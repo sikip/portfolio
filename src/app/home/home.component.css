@@ -1,0 +1,64 @@
+/* --- Tes styles d'origine (inchangés) --- */
+.home {
+    position: relative;
+    background-image: url(../../assets/image/home-bg.jpg);
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+}
+.home:before {
+    content: ""; /* Ajouté car nécessaire pour le pseudo-élément */
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: #151515;
+    opacity: .5;
+}
+.home1 {
+    color: #fff;
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    text-align: center;
+    transform: translateY(-50%);
+    z-index: 2;
+}
+.home1 h1 {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 62px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+.home1 h1 span {
+    color: #00A3E1;
+    font-weight: 900;
+        font-size: 62px;
+}
+.static-text, .is-visible {
+    font-size: 28px;
+    font-weight: 700;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* --- L'animation Clip appliquée sur tes classes --- */
+.cd-words-wrapper {
+    display: inline-block;
+    position: relative;
+    border-bottom: 2px solid #00a3e1;
+    overflow: hidden;
+    vertical-align: bottom;
+    /* La transition s'applique maintenant sur la largeur dynamique */
+    transition: width 0.6s cubic-bezier(0.455, 0.03, 0.515, 0.955);
+    text-align: left;
+    white-space: nowrap;
+}
+
+/* On force le 0 quand c'est caché */
+.cd-words-wrapper.is-hidden {
+    width: 0 !important;
+}
+
+.is-visible {
+    display: inline-block;
+    /* Important pour que offsetWidth mesure correctement */
+}

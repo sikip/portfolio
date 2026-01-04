@@ -1,0 +1,123 @@
+.navbar-active {
+    background-color: #fff;
+    box-shadow: 3px 0 10px #b7c0ce33;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #17181B;
+  }
+  .userpanel .name {
+    width: 100%;
+    top: -48px;
+    position: relative;
+  }
+  .hedernav2{
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 50px;
+    width: 100%;
+    background-color: #17181B;
+    z-index: 10;
+    display: block;
+  }
+  .botttonmenu2{
+    font-size: 20px;
+    line-height: 50px;
+    width: 50px;
+    text-align: center;
+    border-left: 1px solid #3b3c43;
+    float: right;
+  }
+  .botttonmenu2 button{
+    cursor: pointer;
+  }
+  .hedernav2 h2{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: inline-block;
+    color: #fff;
+    font-size: 24px;
+    text-transform: uppercase;
+    line-height: 50px;
+    white-space: nowrap;
+    margin: 0;
+  }
+  @media (min-width: 760px) {
+    .navbar-active{
+        display: none;    
+    }
+  }
+  @media (max-width: 760px){
+    .hedernav2 {
+      width: 100%;
+      align-items: center;
+    }
+    .hedernav{
+      display: none;
+    }
+    .botttonmenu {
+      display: none;
+    }
+    .navbar-active .bottonmenu{
+      display: none;
+    }
+    .bottonmenu span{
+      display: none;
+       }
+       .dropdown-menu{
+        display: none;
+       }
+       .botttonmenu2 span{
+        color: #fff;
+       }
+       .sidebar3{
+        display: none;
+       }
+       .sidebar2{
+        z-index: 3;
+        background: #fff;
+        top: 0;
+       }
+       .navbar-active{
+        position: fixed;
+        width: 100%;
+        z-index: 2;
+       }
+  }
+  
+  .sidebar2 {
+    width: 0;
+    height: 100%;
+    position: fixed;
+    left: 0;
+    overflow-x: hidden;
+    transition: 0.5s;
+  }
+  
+  .sidebar2.open {
+    width: 199px;
+    height: 100%;
+    background-color: #17181B;
+  }
+  @media (max-width: 768px) {
+    .scroll-container {
+      height: 90vh; /* Ajuste la hauteur pour les petits écrans */
+    }
+  } 
+  .botttonmenu2 button{
+    background: transparent;
+    border: none;
+  }
+  ul li a.active ,  ul li a.active i {
+    color: #fff;
+   
+}
+  
+
+
+  
+  
+  

@@ -1,0 +1,12 @@
+<app-loader *ngIf="isLoading"></app-loader>
+
+<div class="app-container" *ngIf="!isLoading">
+    
+    <app-sidmini></app-sidmini>
+
+    <main class="main-content" >
+        <router-outlet ></router-outlet>
+    </main>
+<link rel="stylesheet" href="https://cdn.linearicons.com/free/1.0.0/icon-font.min.css">
+
+</div>

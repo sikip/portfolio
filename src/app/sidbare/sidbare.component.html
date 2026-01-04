@@ -1,0 +1,55 @@
+<div class="a2">
+    <div class="scroll-container" [class.hidden]="!isMenuVisible">
+        <div class="scroll-container">
+
+            <div class="content">
+                <div style="position: relative;display: block;">
+                    <div class="sidebar-menu">
+                        <div class="userpanel">
+                            <div class="image">
+                                <img src="../../assets/image/houssem.png" alt="">
+
+                                <div class="name">
+                                    <h2>Kanzari Houssem</h2>
+
+                                </div>
+                            </div>
+                        </div>
+                        <ul class="list">
+                            <li>
+                                <a [routerLink]="['/home']" routerLinkActive="active"
+                                    [routerLinkActiveOptions]="{ exact: true }"><i class="lnr lnr-home"></i>Home</a>
+                            </li>
+                            <li>
+                                <a [routerLink]="['/abouteme']" routerLinkActive="active"
+                                    [routerLinkActiveOptions]="{ exact: true }"><i class='lnr lnr-user'></i>Aboute
+                                    me</a>
+                            </li>
+                            <li>
+                                <a [routerLink]="['/resum']" routerLinkActive="active"
+                                    [routerLinkActiveOptions]="{ exact: true }"> <i
+                                        class='lnr lnr-license'></i>resum</a>
+                            </li>
+                            <li>
+                                <a [routerLink]="['/portfolio']" routerLinkActive="active"
+                                    [routerLinkActiveOptions]="{ exact: true }"> <i
+                                        class='lnr lnr-briefcase'></i>portfolio</a>
+                            </li>
+                            <li>
+                                <a [routerLink]="['/contact']" routerLinkActive="active"
+                                    [routerLinkActiveOptions]="{ exact: true }"> <i class='lnr lnr-envelope'></i>contact
+                                    me</a>
+                            </li>
+                        </ul>
+                        <div class="menuFooter">
+                       <div class="copy">
+                                <p>2024 &copy; kanzari Houssem<br>All Right Reserved.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdn.linearicons.com/free/1.0.0/icon-font.min.css">

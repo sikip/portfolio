@@ -1,0 +1,15 @@
+<div class="home">
+  <div class="home1">
+    <h1>Kanzari <span>Houssem</span></h1>
+    
+    <p class="cd-headline clip">
+      <span class="static-text">I am a </span>
+      <span class="cd-words-wrapper" 
+            [class.is-hidden]="isClosed"
+            [style.width]="isClosed ? '0px' : currentWidth">
+        <b #wordElement class="is-visible">{{ words[currentWordIndex] }}</b>
+      </span>
+      <span class="cursor" style="padding-left: 10px;">|</span>
+    </p>
+  </div>
+</div>

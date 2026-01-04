@@ -1,0 +1,58 @@
+<div class="home">
+    <div class="homebody">
+        <div class="pageheading">
+            <div class="pageheadingflex">
+                <h2>portfolio.</h2>
+                <i class='lnr lnr-briefcase'></i>
+            </div>
+        </div>
+   <div class="body">
+            <div class="row">
+             <div class="portfolio-filter">
+  <ul>
+    <li (click)="filterProjects('all')" [class.active]="selectedCategory === 'all'">
+      All
+    </li>
+    <li (click)="filterProjects('web')" [class.active]="selectedCategory === 'web'">
+      Web
+    </li>
+    <li (click)="filterProjects('mobile')" [class.active]="selectedCategory === 'mobile'">
+      Mobile
+    </li>
+        <li (click)="filterProjects('other')" [class.active]="selectedCategory === 'other'">
+      Other
+    </li>
+  </ul>
+</div>
+
+<div class="row">
+<div 
+  class="portfolio-container"
+  [@filterAnimation]="selectedCategory">
+
+  <div class="portfolio-item" *ngFor="let project of filteredProjects"
+  
+       [style.background-image]="'url(' + project.image + ')'">
+
+    <figure>
+      <!-- Image visible pour SEO / accessibilité, mais on utilise le background pour overlay -->
+      <img [src]="project.image" alt="{{ project.title }}" />
+
+      <!-- Légende / overlay -->
+      <figcaption>
+        <h3>{{ project.title }}</h3>
+        <span>{{ project.category }}</span>
+      </figcaption>
+    </figure>
+
+  </div>
+</div>
+
+</div>
+
+
+            </div>
+        </div>
+     
+    </div>
+</div>
